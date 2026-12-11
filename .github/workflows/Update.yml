@@ -22,7 +22,7 @@ jobs:
         include:
           - os: ubuntu-latest
             branch: master
-            owner: zhi35
+            owner: xiaomei5201
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout

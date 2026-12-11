@@ -72,7 +72,7 @@ jobs:
           cat CCTV.m3u > iptv.m3u
           cat CNTV.m3u >> iptv.m3u
           sed -i '/#EXTM3U/d' iptv.m3u
-          sed -i '1i #EXTM3U x-tvg-url="https://live.zhi35.com/epg.xml.gz,https://e.erw.cc/all.xml.gz,http://epg.51zmt.top:8000/e.xml.gz" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"' iptv.m3u
+          sed -i '1i #EXTM3U x-tvg-url="https://live.xiaomei5201.com/epg.xml.gz,https://e.erw.cc/all.xml.gz,http://epg.51zmt.top:8000/e.xml.gz" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"' iptv.m3u
           sed -i 's|"https://raw.githubusercontent.com|"https://ghproxy.zhi35.com/https://raw.githubusercontent.com|g' iptv.m3u
           sed -i '/^\s*$/d' iptv.m3u
           
